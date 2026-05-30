@@ -1,4 +1,4 @@
-martCampus
+smartCampus
 🎓 Smart Campus Information System
 A multi-functional web application built using Streamlit that integrates essential academic management modules into a single platform. This project demonstrates the use of Python for building interactive data-driven applications with real-world use cases.
 
